@@ -1,0 +1,45 @@
+Found 5 result files:
+  esn_comparison_results_1.mat
+  esn_comparison_results_2.mat
+  esn_comparison_results_3.mat
+  esn_comparison_results_4.mat
+  esn_comparison_results_5.mat
+
+Summary across 5 files (skipped 0):
+
+=== Standard ESN (normalized [0,1]) ===
+MSE   : 0.0084 ± 8.32e-04
+MAE   : 0.0629 ± 1.80e-03
+RMSE  : 0.0916 ± 4.48e-03
+NRMSE : 0.422440 ± 2.06e-02
+MAPE  : 50.6926 ± 0.4428
+R2    : 0.820886 ± 1.77e-02
+
+=== ESN-GA (normalized [0,1]) ===
+MSE   : 0.0071 ± 2.82e-04
+MAE   : 0.0593 ± 6.18e-04
+RMSE  : 0.0842 ± 1.67e-03
+NRMSE : 0.388484 ± 7.70e-03
+MAPE  : 51.2602 ± 0.1357
+R2    : 0.848765 ± 6.00e-03
+
+=== EO-ESN (normalized [0,1]) ===
+MSE   : 0.0068 ± 1.82e-04
+MAE   : 0.0587 ± 4.91e-04
+RMSE  : 0.0824 ± 1.10e-03
+NRMSE : 0.380163 ± 5.07e-03
+MAPE  : 51.0441 ± 0.4862
+R2    : 0.855200 ± 3.88e-03
+
+GA params (mean ± std):
+  N_res          : 57.96 ± 10.38
+  spectral_radius: 0.0563 ± 0.0159
+  density        : 0.0506 ± 0.0141
+
+EO params (mean ± std):
+  N_res          : 51.39 ± 1.77
+  spectral_radius: 0.0585 ± 0.0242
+  density        : 0.0394 ± 0.0250
+
+Saved aggregated_results.mat
+>> 

@@ -1,0 +1,47 @@
+Found 5 result files:
+  esn_robustness_results_1.mat
+  esn_robustness_results_2.mat
+  esn_robustness_results_3.mat
+  esn_robustness_results_4.mat
+  esn_robustness_results_5.mat
+
+Summary across 5 files (skipped 0):
+Total runs collected: EO-ESN(MSE)=5, EO-ESN(ε)=5
+
+=== EO-ESN (MSE) (normalized [0,1]) ===
+MSE   : 0.006773 ± 0.000070
+RMSE  : 0.082298 ± 0.000426
+MAE   : 0.058815 ± 0.000105
+MAPE  : 51.23 ± 0.13
+NRMSE : 0.379537 ± 0.001962
+R2    : 0.8557 ± 0.0015
+
+=== EO-ESN (ε-Insensitive) (normalized [0,1]) ===
+MSE   : 0.006144 ± 0.000041
+RMSE  : 0.078384 ± 0.000264
+MAE   : 0.056201 ± 0.000212
+MAPE  : 40.80 ± 0.27
+NRMSE : 0.361488 ± 0.001220
+R2    : 0.8691 ± 0.0009
+
+=== Relative Improvement (ε vs MSE) ===
+MSE   : 9.29%
+RMSE  : 4.76%
+MAE   : 4.44%
+MAPE  : 20.35%
+NRMSE : 4.76%
+
+EO-ESN (MSE) params (mean ± std):
+  N_res          : 53.55 ± 4.79
+  spectral_radius: 0.0984 ± 0.0439
+  density        : 0.0166 ± 0.0045
+
+EO-ESN (ε) params (mean ± std):
+  N_res          : 69.80 ± 18.07
+  spectral_radius: 0.9820 ± 0.0308
+  density        : 0.0483 ± 0.0259
+  C              : 3.523 ± 7.251
+  epsilon        : 0.08996 ± 0.02246
+
+Saved aggregated_robustness_results.mat
+>> 
